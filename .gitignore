@@ -1,0 +1,74 @@
+# Compiled files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.lib
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Visual Studio
+.vs/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Build directories
+build/
+dist/
+cmake-build-debug/
+cmake-build-release/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Backup files
+*.backup
+*.orig
+
+# C++ specific
+*.a
+*.so
+*.dylib
+*.dll
+
+# Test output
+test_output.txt
+*.log
+
+# Node modules (if using Node.js for any helpers)
+node_modules/
+package-lock.json
+
+# Python cache files (if any Python scripts are added)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment files
+.env
+.env.local
+
+# Any local configuration
+local_config.txt
